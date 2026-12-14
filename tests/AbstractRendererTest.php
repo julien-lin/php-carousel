@@ -98,7 +98,6 @@ class AbstractRendererTest extends TestCase
         // Use reflection to access protected property
         $reflection = new \ReflectionClass($renderer);
         $property = $reflection->getProperty('translator');
-        $property->setAccessible(true);
         
         $this->assertInstanceOf(ArrayTranslator::class, $property->getValue($renderer));
     }
@@ -114,7 +113,6 @@ class AbstractRendererTest extends TestCase
         // Use reflection to access protected property
         $reflection = new \ReflectionClass($renderer);
         $property = $reflection->getProperty('translator');
-        $property->setAccessible(true);
         
         $this->assertSame($customTranslator, $property->getValue($renderer));
     }

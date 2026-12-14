@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.0] - 2026-12-14
+
+### Breaking Changes
+- Require PHP ^8.5 (minimum)
+- Major version bump for Packagist coordinated release
+
+### Changed
+- Removed deprecated Reflection setAccessible() calls
+- Updated package for PHP 8.5 compatibility
+
+
 ## [1.1.0] - 2024-12-XX
 
 ### Added
